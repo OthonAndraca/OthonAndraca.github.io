@@ -1,0 +1,163 @@
+body{
+  margin:0;
+  background: #34699A;
+  padding: 1rem;
+  font-size: 1rem;
+}
+h4 {
+  font-size: 0.95rem;
+  line-height: 1.5;
+ 
+}
+
+section {
+  background: #FFFFFF;                  /* Fondo  */
+  padding: 1rem;                        /* Espaciado interno */
+  margin: 1rem auto;                    /* Espacio exterior y centrado automático */
+  max-width: 800px;                     /* Limita el ancho máximo de la sección */
+  border-radius: 6px;                   /* Bordes redondeados */
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+
+h1,h2{
+  font-family: 'Lora';
+   text-align: center;
+   border-bottom: 1px solid black;      /* Línea inferior para destacar */
+   padding-bottom: 0.5rem; 
+  font-weight: 800;
+}
+nav ul {
+  display: flex;                     
+  justify-content: center;           
+  gap: 1rem;            
+  list-style: none;         
+  padding: 0;
+}
+#inicio{
+  font-family: 'Comic Sans MS';
+  text-align:center ;
+  border-bottom: 1px solid white;
+   padding-bottom: 0.5rem;
+}
+#lecciones{
+  font-family: 'Playfair Display';
+}
+.btn {
+  display: inline-block;               
+  background: #113F67;                 
+  color: #eee;
+  padding: 0.5rem 1rem;                
+  border-radius: 5px;                   
+  text-decoration: none;               
+}
+
+
+nav a {
+  color: #FDF5AA;                       
+  text-decoration: none;               /* Quita el subrayado */
+}
+#m2{
+  display: flex;                     
+  justify-content: center;           
+  gap: 1rem;            
+  list-style: none;         
+  padding: 0;
+  text-decoration: none;
+  color:#113F67
+}
+
+ table {
+  width: 100%;                          /* La tabla ocupa todo el ancho disponible */
+  border-collapse: collapse;           /* Une los bordes de celdas adyacentes */
+  margin-top: 1rem;                     /* Espacio superior respecto al contenido anterior */
+  background-color: #58A0C8;
+}
+
+
+th, td {
+  border: 1px solid #444;              /* Borde gris oscuro alrededor de cada celda */
+  padding: 0.5rem;                     /* Espaciado interno en celdas */
+}
+
+/* Estilos para el formulario */
+form {
+  display: flex;                       /* Usa Flexbox para organizar campos */
+  flex-direction: column;             /* Acomoda los elementos en columna */
+  gap: 0.5rem;                         /* Espacio entre cada campo */
+  margin-top: 1rem;                   /* Espacio arriba del formulario */
+}
+
+/* Estilos para entradas de texto y áreas de texto */
+input, textarea {
+  padding: 0.5rem;                    /* Espaciado interno */
+  border: none;                       /* Sin bordes por defecto */
+  border-radius: 4px;                 /* Bordes redondeados */
+   background: #E9E3DF;
+}
+#footer {
+  background-color: #113F67;
+  color: #eee;
+  padding: 1rem ;
+  text-align: center;
+  font-size: 0.9rem;
+}
+#horario {
+  overflow-x: auto; /*Investigando vi que para la recursividad podia colocar una barra*/
+  display: block;/*Movimiento de la barra*/
+  max-width: 100%;/*Evita el desvordamiento de la barra*/
+}
+
+#footer a {
+  color: #FFDF5A;
+  margin: 0 1rem;
+  text-decoration: none;   
+}
+
+
+/* Estilos para una pantalla pequena */
+@media (max-width:550px){
+  
+    nav ul, #m2 {
+        flex-direction: column;
+        align-items: center;
+        /* Alinea los elementos al centro en pantallas pequeñas */
+      gap: 0.5rem;
+    }
+     h4 {
+    font-size: 1rem;
+    }
+   
+    .btn {
+  display: inline-block;               
+  background: #113F67;                 
+  color: #eee;
+  padding: 0.5rem 0.5rem;                
+  border-radius: 5px;                   
+  text-decoration: none;               
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+  
+ table {
+  width: 100%;                          /* La tabla ocupa todo el ancho disponible */
+ height: auto;
+ font-size: 0.75rem;
+   
+}
+ th, td {
+  border: 1px solid #444;
+  padding: 0.5rem;
+  background-color: #113F67;
+  color: #eee;
+  text-align: center;
+}
+
+  #contact {
+    padding: 0.5rem;
+    font-size:0.60rem;
+}

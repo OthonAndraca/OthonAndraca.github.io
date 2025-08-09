@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ajedrez" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <title>Aprende ajedrez</title>
+</head>
+
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <div class="logo-titulo">
+        <img src="https://static.vecteezy.com/system/resources/previews/012/974/401/large_2x/neon-blue-contour-chess-figure-knight-on-a-black-background-vector.jpg" alt="Logo de Ajedrez" width="40" height="40" style="vertical-align: middle;" />
+        <h5 style="display: inline;">Academia Real de Ajedrez</h5>
+      </div>
+      <h1 class="inline">Aprende Ajedrez</h1>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#lecciones">Lecciones</a></li>
+      <li><a href="#informacion">Informacion</a></li>
+      <li><a href="#clases">Clases</a></li>
+    </ul>
+  </nav>
+
+  <section id="inicio">
+    <a href="#peon" class="btn">Aprender</a>
+    <a href="#ins" class="btn">Inscripción</a>
+    <h3> </h3>
+    <h3> </h3>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Shaxmat.PNG" alt="Tablero de ajedrez inicial" width="400" style="display: block; margin: auto;" />
+  </section>
+
+  <section id="lecciones">
+    <h2>Lecciones</h2>
+    <ul id="m2">
+      <li><a href="#peon" class="btn">Peon</a></li>
+      <li><a href="#caballo" class="btn">Caballo</a></li>
+      <li><a href="#alfil" class="btn">Alfil</a></li>
+      <li><a href="#torre" class="btn">Torre</a></li>
+      <li><a href="#dama" class="btn">Dama</a></li>
+      <li><a href="#rey" class="btn">Rey</a></li>
+      <li><a href="#otras" class="btn">Otras</a></li>
+    </ul>
+
+    <section id="peon">
+      <h2>Peon</h2>
+      <h4>
+        El peón es la pieza más importante, ya que es el alma de la estructura. Se mueve de una casilla a la vez, aunque en su primer turno puede avanzar dos casillas hacia enfrente. Captura piezas de manera diagonal. Al llegar al otro extremo puede transformarse en cualquier pieza del juego menos en el rey. Cuando un peón se mueve dos casillas hacia adelante desde su posición inicial, puede ser capturado como si solo hubiera avanzado una casilla. Esto solo se puede hacer inmediatamente después de que el otro jugador haga ese movimiento.
+      </h4>
+      <img src="https://enajedrez.com/wp-content/uploads/2022/06/movimiento-del-peon-300x300.webp" alt="Movimiento del peón en ajedrez" width="300" style="display: block; margin: auto;" />
+    </section>
+
+    <section id="caballo">
+      <h2>Caballo</h2>
+      <h4>
+        El caballo es la única pieza que se mueve saltando (no la pueden obstruir las piezas). Se mueve en L en todas las direcciones.
+      </h4>
+      <img src="https://www.ysifueraunapartida.com/wp-content/uploads/2021/12/movimiento-del-caballo-en-ajedrez-con-todas-las-flechas-2.jpg" alt="Movimiento del caballo en ajedrez" width="300" style="display: block; margin: auto;" />
+    </section>
+
+    <section id="alfil">
+      <h2>Alfil</h2>
+      <h4>
+        El alfil se puede mover en cualquier casilla en diagonal. Solo pueden pasar a las casillas de su color (cada jugador tiene uno por color de casilla).
+      </h4>
+      <img src="https://enajedrez.com/wp-content/uploads/2022/06/movimiento-del-alfil-300x300.webp" alt="Movimiento del alfil" width="300" style="display: block; margin: auto;" />
+    </section>
+
+    <section id="torre">
+      <h2>Torre</h2>
+      <h4>
+        La torre se puede mover en cualquier casilla en línea recta (tiene 14 casillas posibles sin importar su posición). Gracias a esta se puede ejecutar el enroque, el cual consiste en mover al rey dos casillas a la izquierda o derecha, colocar del lado contrario y pegado a la torre del enroque (el rey está protegido por la torre). Solo se puede realizar si el rey y la torre no se han movido, si no hay peligro de jaque o obstrucción en su camino.
+      </h4>
+      <img src="https://chesscul.com/wp-content/uploads/2024/10/Captura-de-pantalla-2024-10-28-131836-300x300.jpg" alt="Enroque con torre" width="300" style="display: block; margin: auto;" />
+      <img src="https://enajedrez.com/wp-content/uploads/2022/06/movimiento-de-la-torre-300x300.webp" alt="Movimiento de la torre" width="300" style="display: block; margin: auto;" />
+    </section>
+
+    <section id="dama">
+      <h2>Dama</h2>
+      <h4>
+        La dama puede realizar los movimientos del alfil y de la torre, por lo que es la que más movimiento puede realizar.
+      </h4>
+      <img src="https://enajedrez.com/wp-content/uploads/2022/06/movimiento-de-la-dama-300x300.webp" alt="Movimiento de la dama" width="300" style="display: block; margin: auto;" />
+    </section>
+
+    <section id="rey">
+      <h2>Rey</h2>
+      <h4>
+        El rey es la pieza más importante en todo el juego. Se mueve de casilla en casilla en cualquier dirección. Si el rey se encuentra amenazado por una pieza y puede moverse o protegerse se considera jaque. Si no se puede proteger, se considera jaque mate.
+      </h4>
+      <img src="https://enajedrez.com/wp-content/uploads/2022/06/movimiento-del-rey-300x300.webp" alt="Movimiento del rey" width="300" style="display: block;margin: auto;" />
+    </section>
+
+    <section id="otras">
+      <h2>Otras reglas</h2>
+      <h4>
+        El jugador con blancas inicia el juego. Cuando el rey no está en jaque ni jaque mate pero no puede realizar otro movimiento se considera juego ahogado (empate). Otra forma de empatar es por medio de las tablas, las cuales se acuerdan durante el juego, solo si ambos jugadores aceptan.
+      </h4>
+      <img src="https://ajedrez.pro/wp-content/uploads/2022/08/rey-ahogado-definicion-grafica.jpg" alt="Rey ahogado - empate" width="300" style="display: block; margin: auto;" />
+    </section>
+  </section>
+
+  <section id="informacion">
+    <section id="sobre">
+      <h2>Sobre nosotros</h2>
+      <h4>El objetivo de esta institución es
+        la formar y desarrollar jugadores de ajedrez mediante enseñanza estratégica, práctica constante y fomento del pensamiento crítico, promoviendo el ajedrez como herramienta educativa y competitiva.</h4>
+      <img src="https://playpager.com/images/1x1/chess-1x1.jpg" alt="Imagen01" width="500" style="display:block; 
+          margin:auto;" />
+    </section>
+    <section id="modalidad">
+      <h2>Modalidades</h2>
+      <dl>
+        <dt>Linea:</dt>
+        <dd>Dos horas a la semana los jueves y viernes con tres grupos disponibles
+          Los torneos son los lunes a las 19:30
+          Con duración de una hora en la plataforma de <a href="https://www.chess.com">Chess.com</a> y categorizado según su conocimiento.</dd>
+        <img src="https://www.sndigital.mx/images/stock2/AJEDREZ_OK.jpg" alt="Imagen01" width="500" style="display:block; 
+          margin:auto;" />
+        <dt>Presencial:</dt>
+        <dd>Dos horas a la semana.
+          Los torneos son los jueves y viernes (segun su nivel) a las 19:30
+          Con duración de una hora en la sede principal.</dd>
+        <img src="https://www.gaceta.unam.mx/wp-content/uploads/2020/05/200525-dep1-des-f1-ajedrez-online.jpg" alt="Imagen01" width="500" style="display:block; 
+          margin:auto;" />
+      </dl>
+
+    </section>
+  </section>
+  <div id="clases">
+    <h2>Clases</h2>
+    <!-- Horario de las clases -->
+    <table id="horario" border="1" align="center">
+      <thead>
+        <tr>
+          <th align="center">Horas</th>
+          <th>Lunes</th>
+          <th>Martes</th>
+          <th>Miercoles</th>
+          <th>Jueves</th>
+          <th>Viernes</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr>
+          <td>17:30-18:30</td>
+          <td>Iniciacion I</td>
+          <td>Medio I</td>
+          <td>Pre-ajedrez</td>
+          <td>Iniciacion II</td>
+          <td>Iniciacion I/
+            Pre-ajedrez</td>
+        </tr>
+        <tr>
+          <td>18:00-19:00</td>
+          <td>Iniciacion I</td>
+          <td>Iniciacion II</td>
+          <td>Iniciacion I</td>
+          <td>Iniciacion II</td>
+          <td>Medio I</td>
+        </tr>
+        <tr>
+          <td>18:30-19:30</td>
+          <td>Medio I</td>
+          <td>Iniciacion II</td>
+          <td>Medio II</td>
+          <td>Medio I</td>
+          <td>Medio II</td>
+        </tr>
+        <tr>
+          <td>19:30-20:30</td>
+          <td>Avanzado/Torneo Online</td>
+          <td>Medio II</td>
+          <td>Adultos</td>
+          <td>Online/Torneo Medio</td>
+          <td>Online/Torneo AvAnzado</td>
+        </tr>
+      </tbody>
+    </table>
+    <!--Lista de profesores -->
+    <table border="1" cellpadding="5" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Curso</th>
+          <th>Instructor(a)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Pre-ajedrez</td>
+          <td>Marisol Hernández Humbeta</td>
+        </tr>
+        <tr>
+          <td>Iniciación I</td>
+          <td>Raul Perez Lopez</td>
+        </tr>
+        <tr>
+          <td>Iniciación II</td>
+          <td>Adriana Alazaro Ramirez</td>
+        </tr>
+        <tr>
+          <td>Medio I</td>
+          <td>Paulo Serafín Alcántara</td>
+        </tr>
+        <tr>
+          <td>Medio II</td>
+          <td>Rodrigo Fizfo Gonzalez</td>
+        </tr>
+        <tr>
+          <td>Avanzado</td>
+          <td>Sonia Martines de la Oca</td>
+        </tr>
+        <tr>
+          <td>Adultos</td>
+          <td>Paulo Serafín Alcántara</td>
+        </tr>
+        <tr>
+          <td>Online - Iniciación</td>
+          <td>Adriana Alazaro Ramirez</td>
+        </tr>
+        <tr>
+          <td>Online - Medio</td>
+          <td>Paulo Serafín Alcántara</td>
+        </tr>
+        <tr>
+          <td>Online - Avanzado</td>
+          <td>Sonia Martines de la Oca</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section id="contact">
+      <h2>MAS INFORMACION</h2>
+      <dl>
+        <dt>Correo</dt>
+        <dd>Academiaajedrez@educa.mx</dd>
+      </dl>
+      <dl>
+        <dt>Telefono</dt>
+        <dd>+52-5555665577</dd>
+      </dl>
+    </section>
+    </section>
+    <section id="ins">
+      <h2>Contactanos</h2>
+
+      <!-- Formulario con campos básicos -->
+      <form>
+
+        <!-- Campo de nombre -->
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <!-- Campo de correo electrónico -->
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+
+        <!-- Campo de mensaje -->
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+        <!-- Boton de enviar -->
+        <button type="submit">Enviar</button>
+        <h3> </h3>
+      </form>
+      <footer id="footer">
+        <h5>&copy; 2025 Aprende Ajedrez | Academia Real de Ajedrez</h5>
+
+        <!-- Enlaces a redes sociales -->
+        <div>
+          <a href="https://www.instagram.com/">Instagram</a>
+          <a href="https://www.facebook.com/?locale=es_LA">Facebook</a>
+        </div>
+      </footer>
+</body>
+
+</html>
